@@ -2,26 +2,29 @@
  "generated": "2026-12-07",
  "suppliers": {
   "ameleco": {
-   "count": 2383,
+   "count": 2401,
    "file": "data/items/ameleco.json",
-   "updated": "2026-12-03T21:22:20.886Z"
+   "updated": "2026-12-07T22:55:37.238Z"
   },
   "e-b-horsman-son": {
    "count": 58887,
+   "file": "data/items/e-b-horsman-son.json",
+   "updated": "2026-12-07T23:30:15.250Z",
    "files": [
+    "data/items/e-b-horsman-son.json",
     "data/items/e-b-horsman-son-2.json",
     "data/items/e-b-horsman-son-3.json",
     "data/items/e-b-horsman-son-4.json",
     "data/items/e-b-horsman-son-5.json",
-    "data/items/e-b-horsman-son-6.json",
-    "data/items/e-b-horsman-son.json"
+    "data/items/e-b-horsman-son-6.json"
    ]
   },
   "gescan-division-of-sonepar-canada": {
-   "count": 68973,
+   "count": 69035,
+   "file": "data/items/gescan-division-of-sonepar-canada.json",
+   "updated": "2026-12-07T23:23:40.884Z",
    "files": [
-    "data/items/gescan-division-of-sonepar-canada-10.json",
-    "data/items/gescan-division-of-sonepar-canada-11.json",
+    "data/items/gescan-division-of-sonepar-canada.json",
     "data/items/gescan-division-of-sonepar-canada-2.json",
     "data/items/gescan-division-of-sonepar-canada-3.json",
     "data/items/gescan-division-of-sonepar-canada-4.json",
@@ -30,16 +33,19 @@
     "data/items/gescan-division-of-sonepar-canada-7.json",
     "data/items/gescan-division-of-sonepar-canada-8.json",
     "data/items/gescan-division-of-sonepar-canada-9.json",
-    "data/items/gescan-division-of-sonepar-canada.json"
+    "data/items/gescan-division-of-sonepar-canada-10.json",
+    "data/items/gescan-division-of-sonepar-canada-11.json"
    ]
   },
   "refrigerative-supply-limited-rsl": {
-   "count": 34874,
+   "count": 35368,
+   "file": "data/items/refrigerative-supply-limited-rsl.json",
+   "updated": "2026-12-07T23:30:14.979Z",
    "files": [
+    "data/items/refrigerative-supply-limited-rsl.json",
     "data/items/refrigerative-supply-limited-rsl-2.json",
     "data/items/refrigerative-supply-limited-rsl-3.json",
-    "data/items/refrigerative-supply-limited-rsl-4.json",
-    "data/items/refrigerative-supply-limited-rsl.json"
+    "data/items/refrigerative-supply-limited-rsl-4.json"
    ]
   },
   "grainger-canada": {
@@ -57,9 +63,9 @@
    "updated": "2026-12-04T21:08:31.271Z"
   },
   "guillevin-international": {
-   "count": 79167,
+   "count": 79357,
    "file": "data/items/guillevin-international.json",
-   "updated": "2026-12-05T04:59:53.222Z",
+   "updated": "2026-12-07T23:33:55.054Z",
    "files": [
     "data/items/guillevin-international.json",
     "data/items/guillevin-international-2.json",
@@ -87,7 +93,7 @@
   "texcan-a-sonepar-company": {
    "count": 3702,
    "file": "data/items/texcan-a-sonepar-company.json",
-   "updated": "2026-12-04T22:32:41.657Z"
+   "updated": "2026-12-07T23:34:36.020Z"
   },
   "eecol-electric-a-wesco-company": {
    "count": 81881,
