@@ -90,8 +90,11 @@
    "updated": "2026-12-04T22:32:41.657Z"
   },
   "eecol-electric-a-wesco-company": {
-   "count": 75243,
+   "count": 81881,
+   "file": "data/items/eecol-electric-a-wesco-company.json",
+   "updated": "2026-12-06T20:52:14.565Z",
    "files": [
+    "data/items/eecol-electric-a-wesco-company.json",
     "data/items/eecol-electric-a-wesco-company-2.json",
     "data/items/eecol-electric-a-wesco-company-3.json",
     "data/items/eecol-electric-a-wesco-company-4.json",
@@ -99,22 +102,27 @@
     "data/items/eecol-electric-a-wesco-company-6.json",
     "data/items/eecol-electric-a-wesco-company-7.json",
     "data/items/eecol-electric-a-wesco-company-8.json",
-    "data/items/eecol-electric-a-wesco-company.json"
+    "data/items/eecol-electric-a-wesco-company-9.json"
    ]
   },
   "westburne-division-of-rexel-canada": {
-   "count": 13389,
+   "count": 15139,
+   "file": "data/items/westburne-division-of-rexel-canada.json",
+   "updated": "2026-12-06T23:50:41.673Z",
    "files": [
+    "data/items/westburne-division-of-rexel-canada.json",
     "data/items/westburne-division-of-rexel-canada-2.json",
-    "data/items/westburne-division-of-rexel-canada-3.json",
-    "data/items/westburne-division-of-rexel-canada.json"
+    "data/items/westburne-division-of-rexel-canada-3.json"
    ]
   },
   "nedco-division-of-rexel-canada": {
-   "count": 12228,
+   "count": 14374,
+   "file": "data/items/nedco-division-of-rexel-canada.json",
+   "updated": "2026-12-06T23:41:23.592Z",
    "files": [
+    "data/items/nedco-division-of-rexel-canada.json",
     "data/items/nedco-division-of-rexel-canada-2.json",
-    "data/items/nedco-division-of-rexel-canada.json"
+    "data/items/nedco-division-of-rexel-canada-3.json"
    ]
   }
  }
