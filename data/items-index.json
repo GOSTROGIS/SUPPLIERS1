@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T17:30:00Z",
+ "generated": "2026-12-07T07:40:00Z",
  "suppliers": {
   "ameleco": {
    "count": 2383,
@@ -116,9 +116,9 @@
    ]
   },
   "nedco-division-of-rexel-canada": {
-   "count": 16001,
+   "count": 16217,
    "file": "data/items/nedco-division-of-rexel-canada.json",
-   "updated": "2026-12-07T06:41:25.703Z",
+   "updated": "2026-12-07T07:37:38.001Z",
    "files": [
     "data/items/nedco-division-of-rexel-canada.json",
     "data/items/nedco-division-of-rexel-canada-2.json",
