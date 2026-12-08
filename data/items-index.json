@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07",
+ "generated": "2026-12-08T19:07:03.000Z",
  "suppliers": {
   "ameleco": {
    "count": 2401,
@@ -112,21 +112,18 @@
    ]
   },
   "westburne-division-of-rexel-canada": {
-   "count": 31443,
-   "file": "data/items/westburne-division-of-rexel-canada.json",
-   "updated": "2026-12-08T16:49:09.932Z",
+   "count": 33453,
    "files": [
     "data/items/westburne-division-of-rexel-canada.json",
     "data/items/westburne-division-of-rexel-canada-2.json",
     "data/items/westburne-division-of-rexel-canada-3.json",
     "data/items/westburne-division-of-rexel-canada-4.json",
-    "data/items/westburne-division-of-rexel-canada-5.json"
+    "data/items/westburne-division-of-rexel-canada-5.json",
+    "data/items/westburne-division-of-rexel-canada-6.json"
    ]
   },
   "nedco-division-of-rexel-canada": {
-   "count": 39121,
-   "file": "data/items/nedco-division-of-rexel-canada.json",
-   "updated": "2026-12-08T16:48:53.643Z",
+   "count": 40703,
    "files": [
     "data/items/nedco-division-of-rexel-canada.json",
     "data/items/nedco-division-of-rexel-canada-2.json",
