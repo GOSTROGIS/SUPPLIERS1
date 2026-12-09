@@ -112,22 +112,23 @@
    ]
   },
   "westburne-division-of-rexel-canada": {
-   "count": 35940,
+   "count": 42740,
    "file": "data/items/westburne-division-of-rexel-canada.json",
-   "updated": "2026-12-09T00:11:00.988Z",
+   "updated": "2026-12-09T13:14:00.977Z",
    "files": [
     "data/items/westburne-division-of-rexel-canada.json",
     "data/items/westburne-division-of-rexel-canada-2.json",
     "data/items/westburne-division-of-rexel-canada-3.json",
     "data/items/westburne-division-of-rexel-canada-4.json",
     "data/items/westburne-division-of-rexel-canada-5.json",
-    "data/items/westburne-division-of-rexel-canada-6.json"
+    "data/items/westburne-division-of-rexel-canada-6.json",
+    "data/items/westburne-division-of-rexel-canada-7.json"
    ]
   },
   "nedco-division-of-rexel-canada": {
-   "count": 43566,
+   "count": 49532,
    "file": "data/items/nedco-division-of-rexel-canada.json",
-   "updated": "2026-12-08T23:58:44.877Z",
+   "updated": "2026-12-09T10:11:04.376Z",
    "files": [
     "data/items/nedco-division-of-rexel-canada.json",
     "data/items/nedco-division-of-rexel-canada-2.json",
@@ -135,7 +136,8 @@
     "data/items/nedco-division-of-rexel-canada-4.json",
     "data/items/nedco-division-of-rexel-canada-5.json",
     "data/items/nedco-division-of-rexel-canada-6.json",
-    "data/items/nedco-division-of-rexel-canada-7.json"
+    "data/items/nedco-division-of-rexel-canada-7.json",
+    "data/items/nedco-division-of-rexel-canada-8.json"
    ]
   }
  }
