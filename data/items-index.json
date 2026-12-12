@@ -152,6 +152,11 @@
    "count": 479,
    "file": "data/items/commercial-lighting-products-ltd.json",
    "updated": "2026-12-12T16:34:28.216Z"
+  },
+  "ecs-electrical-cable-supply": {
+   "count": 1916,
+   "file": "data/items/ecs-electrical-cable-supply.json",
+   "updated": "2026-12-12T16:53:27.184Z"
   }
  }
 }
