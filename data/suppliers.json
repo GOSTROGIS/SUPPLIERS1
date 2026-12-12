@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-04",
+ "generated": "2026-12-12",
  "region": "British Columbia, Canada",
- "about": "Mechanical and electrical suppliers with a verified physical presence in BC. Feeds SlipCurve Estimating via engine/mc-suppliers.js. Researched and verified against company sites and branch locators on 2026-12-03; branch lists are the verified subsets — large nationals may run additional small counters.",
+ "about": "Mechanical and electrical suppliers with a verified physical presence in BC. Feeds SlipCurve Estimating via engine/mc-suppliers.js. Researched and verified against company sites and branch locators on 2026-12-03; branch lists are the verified subsets \u2014 large nationals may run additional small counters.",
  "suppliers": [
   {
    "id": "abb-canada-electrification",
@@ -360,7 +360,7 @@
    ],
    "phone": "604-502-9122",
    "website": "https://www.bartlegibson.com",
-   "notes": "Founded 1944; Western Canada plumbing/heating wholesaler with a full electrical division — one of the few suppliers covering both trades; phone shown is the Surrey branch",
+   "notes": "Founded 1944; Western Canada plumbing/heating wholesaler with a full electrical division \u2014 one of the few suppliers covering both trades; phone shown is the Surrey branch",
    "source": "https://www.bartlegibson.com"
   },
   {
@@ -1087,7 +1087,7 @@
    ],
    "phone": "778-588-7635",
    "website": "https://www.nee.ca",
-   "notes": "National distributor of propane, petroleum and heating equipment; HQ listed as Port Coquitlam by the BBB (one source says Mississauga, ON — confirm before outreach)",
+   "notes": "National distributor of propane, petroleum and heating equipment; HQ listed as Port Coquitlam by the BBB (one source says Mississauga, ON \u2014 confirm before outreach)",
    "source": "https://www.nee.ca"
   },
   {
@@ -1811,7 +1811,7 @@
    ],
    "phone": "604-581-5815",
    "website": "https://kasasupply.com",
-   "notes": "Plumbing/mechanical wholesaler; no online storefront — informational site only, no published prices; phone shown is the Surrey head office",
+   "notes": "Plumbing/mechanical wholesaler; no online storefront \u2014 informational site only, no published prices; phone shown is the Surrey head office",
    "source": "https://kasasupply.com/locations/"
   },
   {
@@ -1993,7 +1993,7 @@
    ],
    "phone": "n/a",
    "website": "https://www.spartancontrols.com",
-   "notes": "Emerson Impact Partner — controls/instrumentation specialty; catalogue online but sales are quote/account-based, no public prices",
+   "notes": "Emerson Impact Partner \u2014 controls/instrumentation specialty; catalogue online but sales are quote/account-based, no public prices",
    "source": "https://www.spartancontrols.com/contact-us/"
   },
   {
@@ -2347,6 +2347,1057 @@
    "website": "https://www.appliedcanada.ca",
    "notes": "Industrial MRO distributor (bearings, power transmission, motors, hydraulics, pneumatics); 12 BC service-centre listings in 9 cities verified on appliedcanada.ca's own locator 2026-12-04 (site is Cloudflare-gated to automated browsers; read via Gabriel's Chrome); Prince George and Quesnel each show two listings that may be old-vs-new duplicates in the site's own data; no Delta centre (nearest is Surrey); Hypower Surrey shares the Applied Surrey address",
    "source": "https://www.appliedcanada.ca/store-finder"
+  },
+  {
+   "id": "assa-industrial-supply",
+   "name": "ASSA Industrial Supply",
+   "trades": [
+    "electrical"
+   ],
+   "categories": [
+    "electrical distribution",
+    "lighting"
+   ],
+   "divisions": [
+    "26"
+   ],
+   "hq": "Surrey, BC",
+   "locations": [
+    {
+     "city": "Surrey"
+    },
+    {
+     "city": "Richmond"
+    }
+   ],
+   "phone": "n/a",
+   "website": "https://assaindustrial.com",
+   "notes": "Full-line electrical and lighting distributor for commercial/industrial customers, HQ Surrey plus Richmond location per IMARK Canada (joined 2022-01-01); own website is currently a placeholder and place listings use the variant name Assa Industrial Ltd.",
+   "source": "https://krwl.omeclk.com/portal/public/ViewCommInBrowser.jsp?Sv4%2BeOSSucwMoaFyU2rmXps525urNjw5tLEx8GX4dcbl17rOyK39xE%2FT4K6haAp%2FVn3xv%2BdeV2MuRy0%2FNqZ9Xg%3D%3DA"
+  },
+  {
+   "id": "renegade-electric-supply-ltd",
+   "name": "Renegade Electric Supply Ltd.",
+   "trades": [
+    "electrical"
+   ],
+   "categories": [
+    "lighting & controls",
+    "EV charging",
+    "LV distribution",
+    "transformers",
+    "MV switchgear",
+    "unit substations",
+    "UPS"
+   ],
+   "divisions": [
+    "26"
+   ],
+   "hq": "Burnaby, BC",
+   "locations": [
+    {
+     "city": "Burnaby"
+    }
+   ],
+   "phone": "604-637-3013",
+   "website": "http://www.renegadeelectricsupply.com/",
+   "notes": "Locally owned BC electrical distributor at 5029 Still Creek Ave, Burnaby (BC Hydro lists it as head office), specializing in ASHRAE lighting controls, EV charging, distribution and switchgear takeoffs/design-build support.",
+   "source": "http://www.renegadeelectricsupply.com/"
+  },
+  {
+   "id": "rexel-utility-a-division-of-rexel-canada-electri",
+   "name": "Rexel Utility (a division of Rexel Canada Electrical Inc.)",
+   "trades": [
+    "electrical"
+   ],
+   "categories": [
+    "medium/high-voltage utility products",
+    "transmission & distribution",
+    "substation products",
+    "utility hardware"
+   ],
+   "divisions": [
+    "26"
+   ],
+   "hq": "Mississauga, ON",
+   "locations": [
+    {
+     "city": "Surrey"
+    }
+   ],
+   "phone": "n/a",
+   "website": "https://rexelutility.ca",
+   "notes": "Premier Canadian distributor of medium/high-voltage products for utilities, REAs and transmission/distribution/substation contractors; Surrey is a regional sales team and distribution centre, parent Rexel Canada Electrical Inc. is headquartered in Mississauga, ON.",
+   "source": "https://rexelutility.ca/our-suppliers/hendrix-aerial-cable-systems/"
+  },
+  {
+   "id": "brite-lite",
+   "name": "Brite-Lite",
+   "trades": [
+    "electrical"
+   ],
+   "categories": [
+    "commercial LED lighting",
+    "electrical supplies",
+    "EV charging stations"
+   ],
+   "divisions": [
+    "26"
+   ],
+   "hq": "Delta, BC",
+   "locations": [
+    {
+     "city": "Delta"
+    },
+    {
+     "city": "Kelowna"
+    },
+    {
+     "city": "Victoria"
+    }
+   ],
+   "phone": "604-525-5549",
+   "website": "https://brite-lite.com",
+   "notes": "Lighting/electrical supplier since 1980; BC Hydro lists Delta (1119 Cliveden Ave) as head office, plus Kelowna (250-862-8721) and Victoria (250-391-5997), focused on complete LED commercial/industrial/institutional solutions.",
+   "source": "https://www.bchydro.com/ecatalog/eCatServlet?cmd=product_details_psp&prdId=41387&catId&pid=382&rid=336&eid=37"
+  },
+  {
+   "id": "national-cable-specialists",
+   "name": "National Cable Specialists",
+   "trades": [
+    "electrical"
+   ],
+   "categories": [
+    "wire & cable",
+    "electrical/electronic cable",
+    "custom cabling & packaging",
+    "reel management"
+   ],
+   "divisions": [
+    "26"
+   ],
+   "hq": "n/a",
+   "locations": [
+    {
+     "city": "Abbotsford"
+    }
+   ],
+   "phone": "1-800-667-3803",
+   "website": "https://nationalcablespecialists.ca",
+   "notes": "Electrical/electronic wire and cable distributor with warehouses across Canada and custom tagging, paralleling, pulling-eye terminations and reel programs; own site gives Western Region toll-free number but no BC city or HQ, and IMARK listed it under Coquitlam, BC in 2022 vs Abbotsford candidate/listing.",
+   "source": "https://nationalcablespecialists.ca"
+  },
+  {
+   "id": "gibson-electrical-supply",
+   "name": "Gibson Electrical Supply",
+   "trades": [
+    "electrical"
+   ],
+   "categories": [
+    "lighting",
+    "wiring devices",
+    "boxes",
+    "breakers and panels",
+    "wire",
+    "conduit fittings"
+   ],
+   "divisions": [
+    "26"
+   ],
+   "hq": "n/a",
+   "locations": [
+    {
+     "city": "Surrey"
+    },
+    {
+     "city": "Abbotsford"
+    },
+    {
+     "city": "Kelowna"
+    }
+   ],
+   "phone": "604-729-1818",
+   "website": "https://gibson.supply/",
+   "notes": "Wholesale electrical supply; Surrey/Abbotsford/Kelowna branches and phones from place listings only \u2014 own site shows store categories but no contact/location text; HQ unverified.",
+   "source": "https://gibson.supply/store/category/commercial-lighting/"
+  },
+  {
+   "id": "braro-industries-inc",
+   "name": "Braro Industries Inc.",
+   "trades": [
+    "electrical"
+   ],
+   "categories": [
+    "electrical boxes and covers",
+    "LED lighting",
+    "smoke alarms",
+    "agriculture supplies"
+   ],
+   "divisions": [
+    "26"
+   ],
+   "hq": "Surrey, BC",
+   "locations": [
+    {
+     "city": "Surrey"
+    },
+    {
+     "city": "Abbotsford"
+    }
+   ],
+   "phone": "604-354-9281",
+   "website": "https://braroindustries.com/",
+   "notes": "Electrical/lighting wholesale, import/export from Surrey warehouse; own site lists Surrey + Abbotsford only \u2014 Kelowna listing found elsewhere marked possibly temporarily closed, not verified on own site.",
+   "source": "https://braroindustries.com/"
+  },
+  {
+   "id": "flashdash-electrical-supplies-ltd",
+   "name": "FlashDash Electrical Supplies Ltd.",
+   "trades": [
+    "electrical"
+   ],
+   "categories": [
+    "LED lighting",
+    "wiring devices",
+    "boxes and enclosures",
+    "bathroom fans"
+   ],
+   "divisions": [
+    "26"
+   ],
+   "hq": "Surrey, BC",
+   "locations": [
+    {
+     "city": "Surrey"
+    }
+   ],
+   "phone": "604-373-4400",
+   "website": "https://flashdash.ca/",
+   "notes": "Surrey electrical wholesale supplier stocked in Surrey; 'Ltd.' from business/job listings, site trades as FlashDash Electrical Supplies.",
+   "source": "https://flashdash.ca/"
+  },
+  {
+   "id": "canadian-wholesale-lighting-cwll",
+   "name": "Canadian Wholesale Lighting (CWLL)",
+   "trades": [
+    "electrical"
+   ],
+   "categories": [
+    "commercial LED lighting",
+    "high bay and parking lot lighting",
+    "wall packs",
+    "panels and troffers"
+   ],
+   "divisions": [
+    "26"
+   ],
+   "hq": "Kelowna, BC",
+   "locations": [
+    {
+     "city": "Kelowna"
+    }
+   ],
+   "phone": "1-866-628-4278",
+   "website": "http://canadianwholesalelighting.com/",
+   "notes": "Kelowna wholesale LED lighting supplier (own GLED brand); candidate domain cwll.ca not verified \u2014 live site is canadianwholesalelighting.com; local phone 778-484-2955 per BBB/listing, toll-free from own catalogue.",
+   "source": "http://canadianwholesalelighting.com/"
+  },
+  {
+   "id": "fero-led-lighting",
+   "name": "Fero LED Lighting",
+   "trades": [
+    "electrical"
+   ],
+   "categories": [
+    "LED tape light",
+    "LED drivers and controllers",
+    "LED fixtures",
+    "aluminum channels"
+   ],
+   "divisions": [
+    "26"
+   ],
+   "hq": "Victoria, BC",
+   "locations": [
+    {
+     "city": "Victoria"
+    }
+   ],
+   "phone": "250-727-1384",
+   "website": "https://www.feroled.com/",
+   "notes": "Victoria LED wholesaler/distributor, by appointment only, supplying retailers on Vancouver Island and Lower Mainland via where-to-buy dealers.",
+   "source": "https://www.feroled.com/"
+  },
+  {
+   "id": "jacques-electric-1997-ltd",
+   "name": "Jacques Electric 1997 Ltd.",
+   "trades": [
+    "electrical",
+    "mechanical"
+   ],
+   "categories": [
+    "electric motors",
+    "generators",
+    "welders",
+    "pumps",
+    "motor repair and rewind"
+   ],
+   "divisions": [
+    "26",
+    "23"
+   ],
+   "hq": "Dawson Creek, BC",
+   "locations": [
+    {
+     "city": "Dawson Creek"
+    }
+   ],
+   "phone": "250-782-7029",
+   "website": "https://jacqueselectric.com/",
+   "notes": "Locally owned electrical motor repair/distribution since 1959 serving Northeastern BC and Alberta; EASA member, authorized welder warranty service, Cummins generator distributor.",
+   "source": "https://jacqueselectric.com/"
+  },
+  {
+   "id": "tedco-electric-1988-inc",
+   "name": "Tedco Electric (1988) Inc.",
+   "trades": [
+    "electrical",
+    "HVAC"
+   ],
+   "categories": [
+    "electric motors",
+    "VFDs",
+    "pumps",
+    "gearboxes",
+    "HVAC belts and controls",
+    "motor repair and rewinding"
+   ],
+   "divisions": [
+    "26",
+    "23"
+   ],
+   "hq": "n/a",
+   "locations": [
+    {
+     "city": "Abbotsford"
+    },
+    {
+     "city": "Surrey"
+    }
+   ],
+   "phone": "604-853-2517",
+   "website": "https://www.tedcoelectric.com/",
+   "notes": "Motor/VFD/pump sales plus Surrey (Port Kells) repair shop; Abbotsford sales 604-853-2517, Surrey 604-882-8762; legal suffix (1988) Inc. from place/directory listings, own site trades as Tedco Electric and does not label an HQ.",
+   "source": "https://www.tedcoelectric.com/"
+  },
+  {
+   "id": "adi-global-distribution-inc",
+   "name": "ADI Global Distribution Inc.",
+   "trades": [
+    "electrical"
+   ],
+   "categories": [
+    "security",
+    "fire and life safety",
+    "AV",
+    "low-voltage",
+    "datacom and networking",
+    "access control"
+   ],
+   "divisions": [
+    "26"
+   ],
+   "hq": "Melville, NY",
+   "locations": [
+    {
+     "city": "Burnaby"
+    }
+   ],
+   "phone": "604-291-8401",
+   "website": "https://www.en.adiglobaldistribution.ca/",
+   "notes": "Wholesale security/AV/low-voltage distributor for licensed dealers/installers; Burnaby branch (3144 Thunderbird Crescent, per CEDIA/place listing) is the BC location, branch phone from place listing, national customer care 1-877-228-6739 on own site; Canadian site is en.adiglobaldistribution.ca (adiglobal.com/ca redirects there).",
+   "source": "https://www.en.adiglobaldistribution.ca/ ; https://cedia.org/smart-home-professionals/tech-business-summits/vancouver/"
+  },
+  {
+   "id": "linestar-utility-supply-inc",
+   "name": "LineStar Utility Supply Inc.",
+   "trades": [
+    "electrical"
+   ],
+   "categories": [
+    "lineman tools",
+    "hot-line tools",
+    "safety and PPE",
+    "hydraulic tools",
+    "testing and repair"
+   ],
+   "divisions": [
+    "26"
+   ],
+   "hq": "Calgary, AB",
+   "locations": [
+    {
+     "city": "Surrey"
+    },
+    {
+     "city": "Salmon Arm"
+    }
+   ],
+   "phone": "604-594-2701",
+   "website": "https://linestar.ca",
+   "notes": "Utility/lineman tool and safety distributor with sales/repairs in Surrey and sales/high-voltage testing/repairs in Salmon Arm; domain linestar.ca verified; 2025 company report says head office Calgary, AB (older sources say Surrey, BC, where founded 2005); site title also shows 'Linestar Utility Inc.'",
+   "source": "https://linestar.ca/pages/linestar-locations ; https://scalca.blob.core.windows.net/2025/LineStar_Utility_Supply_Inc_2025_SHETs9.pdf"
+  },
+  {
+   "id": "shelley-automation",
+   "name": "Shelley Automation",
+   "trades": [
+    "electrical"
+   ],
+   "categories": [
+    "industrial automation",
+    "robotics",
+    "motion control",
+    "pneumatics",
+    "sensing and vision",
+    "machine safety"
+   ],
+   "divisions": [
+    "26"
+   ],
+   "hq": "Toronto, ON",
+   "locations": [
+    {
+     "city": "Delta"
+    }
+   ],
+   "phone": "604-952-4020",
+   "website": "https://shelley.com/",
+   "notes": "Industrial automation distributor since 1959; BC office at 112-7350 72nd Street, Delta (own brochure labels it 'Vancouver Office', Yaskawa distributor listing confirms Delta address/phone); candidate domain shelleyautomation.com is not the company site \u2014 shelley.com is; exact legal name unverified (R.G. Shelley Ltd. / Shelley Automation Inc. appear as aliases).",
+   "source": "https://shelley.com/ ; https://shelley.com/wp-content/uploads/2018/06/Technology-Brochure-2018.pdf ; https://www.yaskawa.com/support-training/support/sales-canada"
+  },
+  {
+   "id": "proax-technologies-ltd",
+   "name": "Proax Technologies Ltd.",
+   "trades": [
+    "electrical"
+   ],
+   "categories": [
+    "automation and robotics",
+    "motion control",
+    "pneumatics",
+    "industrial controls",
+    "machine safety",
+    "mechanical solutions"
+   ],
+   "divisions": [
+    "26"
+   ],
+   "hq": "Mississauga, ON",
+   "locations": [
+    {
+     "city": "Surrey"
+    }
+   ],
+   "phone": "604-597-8830",
+   "website": "https://proax.ca/",
+   "notes": "Technical automation distributor since 1962; head office Mississauga, ON and Surrey branch (10230 Grace Road) per own supply-chain statement; Surrey phone from place listing, national 1-866-592-1240 on own site.",
+   "source": "https://proax.ca/ ; https://ghost.proax.ca/en/proax-technologies-commitment-to-combatting-forced-and-child-labour/"
+  },
+  {
+   "id": "crane-supply",
+   "name": "Crane Supply",
+   "trades": [
+    "mechanical"
+   ],
+   "categories": [
+    "pipe, valves and fittings",
+    "plumbing",
+    "heating",
+    "fire protection",
+    "industrial PVF",
+    "piping accessories"
+   ],
+   "divisions": [
+    "22",
+    "23"
+   ],
+   "hq": "Vaughan, ON",
+   "locations": [
+    {
+     "city": "Langley"
+    }
+   ],
+   "phone": "604-513-9669",
+   "website": "https://www.cranesupply.com/",
+   "notes": "Deschenes Group PVF distributor (acquired 2022), 27 coast-to-coast stocking locations; current BC listing is 19900 84 Ave, Langley Township (older Surrey listing appears superseded/relocated).",
+   "source": "https://www.cranesupply.com/"
+  },
+  {
+   "id": "pinacle-stainless-steel-inc",
+   "name": "PinAcle Stainless Steel Inc.",
+   "trades": [
+    "mechanical"
+   ],
+   "categories": [
+    "stainless steel pipe and tube",
+    "fittings",
+    "flanges",
+    "valves",
+    "fasteners",
+    "pipe supports",
+    "alloy steel fluid handling"
+   ],
+   "divisions": [
+    "22"
+   ],
+   "hq": "Saint-Laurent, QC",
+   "locations": [
+    {
+     "city": "Surrey"
+    }
+   ],
+   "phone": "1-800-322-0086",
+   "website": "https://www.pinacle.ca/",
+   "notes": "Canada's largest stocking distributor of stainless/alloy industrial plumbing and fluid-handling products, founded 1987 in St. Laurent; Deschenes Group acquired it effective 2025-01-31 (six outlets); BC warehouse at 9755 190 St, Surrey.",
+   "source": "https://www.pinacle.ca/"
+  },
+  {
+   "id": "m-a-stewart-sons-ltd",
+   "name": "M.A. Stewart & Sons Ltd.",
+   "trades": [
+    "mechanical"
+   ],
+   "categories": [
+    "valves",
+    "fittings",
+    "actuators",
+    "strainers",
+    "plumbing",
+    "mechanical/HVAC",
+    "industrial PVF",
+    "lead-free products"
+   ],
+   "divisions": [
+    "22",
+    "23"
+   ],
+   "hq": "Surrey, BC",
+   "locations": [
+    {
+     "city": "Surrey"
+    }
+   ],
+   "phone": "604-594-8431",
+   "website": "https://www.mastewart.com/",
+   "notes": "Valve/fittings manufacturer and master distributor; head office 12900-87th Avenue, Surrey, BC V3W 3H9 (toll-free 1-800-594-8431), with Edmonton, Ajax and Dollard-des-Ormeaux branches.",
+   "source": "https://www.mastewart.com/"
+  },
+  {
+   "id": "state-pipe-supply-inc",
+   "name": "State Pipe & Supply, Inc.",
+   "trades": [
+    "mechanical"
+   ],
+   "categories": [
+    "carbon steel pipe",
+    "engineered steel pipeline systems",
+    "spiral pipe",
+    "pipe lining and coating",
+    "flanges and fittings"
+   ],
+   "divisions": [
+    "22"
+   ],
+   "hq": "Rialto, CA",
+   "locations": [
+    {
+     "city": "Surrey"
+    }
+   ],
+   "phone": "604-582-0591",
+   "website": "https://statepipe.com/",
+   "notes": "SeAH Steel-owned West Coast carbon-steel pipe distributor founded 1949; HQ moved to Rialto, CA in 2010 when Canadian branch opened; Surrey yard listed at 12745 116 Ave (place listing also shows 11685 Pine Rd, Surrey - address listings differ).",
+   "source": "https://statepipe.com/company-timeline-2/"
+  },
+  {
+   "id": "north-american-pipe-steel-inc-napsteel",
+   "name": "North American Pipe & Steel Inc. (NAPSteel)",
+   "trades": [
+    "mechanical"
+   ],
+   "categories": [
+    "carbon steel pipe",
+    "ERW pipe",
+    "DSAW pipe",
+    "seamless pipe",
+    "galvanized pipe",
+    "pipe fabrication"
+   ],
+   "divisions": [
+    "22"
+   ],
+   "hq": "Longview, WA",
+   "locations": [
+    {
+     "city": "Surrey"
+    }
+   ],
+   "phone": "1-800-665-7473",
+   "website": "https://www.napsteel.com/",
+   "notes": "Carbon steel pipe distributor across Canada/USA for 30+ years; Canadian corporate sales/branch at 11933 Tannery Rd, Surrey, BC V3V 3X1, USA office at 7 International Way, Longview, WA.",
+   "source": "https://www.napsteel.com/"
+  },
+  {
+   "id": "fabco-plastics-wholesale-limited",
+   "name": "Fabco Plastics Wholesale Limited",
+   "trades": [
+    "mechanical"
+   ],
+   "categories": [
+    "thermoplastic pipe and fittings",
+    "PVC/CPVC pipe and fittings",
+    "HDPE/PP sheet",
+    "industrial valves",
+    "pumps",
+    "filtration",
+    "plastic tanks",
+    "FRP products",
+    "instrumentation"
+   ],
+   "divisions": [
+    "22"
+   ],
+   "hq": "Maple, ON",
+   "locations": [
+    {
+     "city": "Surrey"
+    }
+   ],
+   "phone": "604-882-1564",
+   "website": "https://www.fabcoplastics.com/",
+   "notes": "Candidate 'FABCO Plastics Western' trades as Fabco Plastics Wholesale Limited on its site; sole BC branch at 9511-194A Street, Surrey, with other hubs in Maple ON, Acheson AB, Saskatoon SK and Laval QC; industrial/commercial/municipal plastics distributor since 1962.",
+   "source": "https://www.fabcoplastics.com/fabco-plastics-wholesale-limited-60-years-of-courage-service-and-growth/"
+  },
+  {
+   "id": "cg-industrial-specialties-ltd-cgis",
+   "name": "CG Industrial Specialties Ltd. (CGIS)",
+   "trades": [
+    "mechanical"
+   ],
+   "categories": [
+    "industrial valves",
+    "severe-service valves",
+    "actuators",
+    "valve controls and automation",
+    "valve inspection/repair",
+    "process valves"
+   ],
+   "divisions": [
+    "22"
+   ],
+   "hq": "Vancouver, BC",
+   "locations": [
+    {
+     "city": "Vancouver"
+    },
+    {
+     "city": "Prince George"
+    }
+   ],
+   "phone": "604-263-1671",
+   "website": "https://cgis.ca/",
+   "notes": "Vancouver HQ/service centre at 558 East Kent Avenue South; Prince George branch (250-562-8261) verified in 2023 Resource Connector directory, not listed in fetched homepage text; 24-hour valve service line 1-888-663-1671 on own site; founded 1980, oil & gas/mining/pulp & paper/water focus.",
+   "source": "http://cgis.ca/"
+  },
+  {
+   "id": "dnow-canada-ulc-distributionnow",
+   "name": "DNOW Canada ULC (DistributionNOW)",
+   "trades": [
+    "mechanical"
+   ],
+   "categories": [
+    "pipe, valves and fittings (PVF)",
+    "pumps",
+    "industrial/MRO supplies",
+    "oilfield supply",
+    "valve repair and actuation",
+    "process/production equipment"
+   ],
+   "divisions": [
+    "22"
+   ],
+   "hq": "Calgary, AB",
+   "locations": [
+    {
+     "city": "Fort St. John"
+    },
+    {
+     "city": "Kamloops"
+    },
+    {
+     "city": "Prince George"
+    }
+   ],
+   "phone": "250-785-5677",
+   "website": "https://www.dnow.com/canada",
+   "notes": "Canadian arm of Houston-based DNOW; Canada HQ Calgary (403-531-5600). BC branches verified in 2023 Resource Connector directory (own site fetched text does not list branches): Fort St. John 11824 Alaska Road 250-785-5677, Kamloops 696 Cree Road 250-372-5650, plus Prince George 3945 22 Avenue 250-562-9036 not in candidate list.",
+   "source": "https://www.dnow.com/canada"
+  },
+  {
+   "id": "fred-surridge-ltd",
+   "name": "Fred Surridge Ltd.",
+   "trades": [
+    "mechanical"
+   ],
+   "categories": [
+    "waterworks",
+    "fire hydrants",
+    "valves",
+    "water/sewer pipe and fittings",
+    "water meters and assemblies",
+    "brass fittings",
+    "pumps",
+    "castings"
+   ],
+   "divisions": [
+    "22"
+   ],
+   "hq": "Richmond, BC",
+   "locations": [
+    {
+     "city": "Richmond"
+    },
+    {
+     "city": "West Kelowna"
+    },
+    {
+     "city": "Parksville"
+    },
+    {
+     "city": "Prince George"
+    }
+   ],
+   "phone": "604-271-4343",
+   "website": "https://fredsurridge.ca/",
+   "notes": "BC water/wastewater distributor; own site lists Richmond 11871 Machrina Way (HQ, 1-800-663-5857), West Kelowna 1245 Industrial Rd 250-769-9000, Parksville 1245 Taylor Road 250-954-0368, Prince George 2150 Robertson Street 250-564-4340; .ca and .com domains both in use.",
+   "source": "http://www.fredsurridge.com/"
+  },
+  {
+   "id": "northlands-water-sewer-supplies-ltd",
+   "name": "Northlands Water & Sewer Supplies Ltd.",
+   "trades": [
+    "mechanical"
+   ],
+   "categories": [
+    "waterworks",
+    "water/sewer pipe and fittings",
+    "valves",
+    "fire hydrants",
+    "pumps"
+   ],
+   "divisions": [
+    "22"
+   ],
+   "hq": "Prince George, BC",
+   "locations": [
+    {
+     "city": "Prince George"
+    }
+   ],
+   "phone": "250-561-1884",
+   "website": "https://www.northlandswater.ca/",
+   "notes": "Independent Prince George waterworks supplier at 1733 Lyon Street; own contact page gives phone 250-561-1884 (250-561-1830 is fax, mislisted as phone in some directories); established 1995 per directory listings.",
+   "source": "https://www.northlandswater.ca/index.php/contact-us/"
+  },
+  {
+   "id": "flowsystems-distribution-inc-flow-systems",
+   "name": "FlowSystems Distribution Inc. (Flow Systems)",
+   "trades": [
+    "mechanical"
+   ],
+   "categories": [
+    "water meters",
+    "flow monitoring",
+    "wastewater/stormwater monitoring",
+    "AMI data collectors"
+   ],
+   "divisions": [
+    "22"
+   ],
+   "hq": "West Kelowna, BC",
+   "locations": [
+    {
+     "city": "West Kelowna"
+    }
+   ],
+   "phone": "236-766-1999",
+   "website": "https://www.flowsystems.ca/",
+   "notes": "Municipal water/wastewater/stormwater measurement supplier for BC/Yukon utilities; Neptune water meters (MACH 10, T-10) and R900 data collectors; legal name confirmed in City of Vancouver/Richmond contract awards at 108-3310 Carrington Rd, West Kelowna.",
+   "source": "https://www.flowsystems.ca/"
+  },
+  {
+   "id": "delta-water-products",
+   "name": "Delta Water Products",
+   "trades": [
+    "mechanical"
+   ],
+   "categories": [
+    "pumps and motors",
+    "irrigation",
+    "civil waterworks",
+    "wastewater/septic",
+    "building/hydronic systems",
+    "drilling products"
+   ],
+   "divisions": [
+    "22",
+    "23"
+   ],
+   "hq": "Chilliwack, BC",
+   "locations": [
+    {
+     "city": "Kamloops"
+    },
+    {
+     "city": "Chilliwack"
+    },
+    {
+     "city": "Duncan"
+    },
+    {
+     "city": "West Kelowna"
+    }
+   ],
+   "phone": "604-793-4040",
+   "website": "https://deltawaterproducts.com/",
+   "notes": "Delta Water Products Group; design/supply/install/service for agriculture, civil/municipal and industrial water systems across Western Canada; head office Chilliwack per its own forced-labour report (founded Kamloops 1978); Duncan branch is 5101 Polkey Rd, Cowichan Valley.",
+   "source": "https://deltawaterproducts.com/"
+  },
+  {
+   "id": "national-fire-equipment-ltd",
+   "name": "National Fire Equipment Ltd.",
+   "trades": [
+    "mechanical"
+   ],
+   "categories": [
+    "fire sprinkler systems",
+    "standpipe equipment",
+    "fire extinguishers",
+    "fire hose/cabinets",
+    "valves and backflow preventers",
+    "fire pumps"
+   ],
+   "divisions": [
+    "22"
+   ],
+   "hq": "Concord, ON",
+   "locations": [
+    {
+     "city": "Burnaby"
+    }
+   ],
+   "phone": "604-420-1131",
+   "website": "http://www.nationalfire.com/",
+   "notes": "Canadian fire-protection manufacturer/supplier (est. 1959), BC branch Burnaby (7972 Winston St); acquired April 2025 by Wolseley Canada/Ferguson per its own site; toll-free 1-800-267-8508.",
+   "source": "http://www.nationalfire.com/"
+  },
+  {
+   "id": "new-line-hose-fittings",
+   "name": "New-Line Hose & Fittings",
+   "trades": [
+    "mechanical"
+   ],
+   "categories": [
+    "industrial and hydraulic hose",
+    "hose fittings and couplings",
+    "valves",
+    "camlocks",
+    "pipe fittings",
+    "reels and gauges"
+   ],
+   "divisions": [
+    "22"
+   ],
+   "hq": "Surrey, BC",
+   "locations": [
+    {
+     "city": "Surrey"
+    },
+    {
+     "city": "Nanaimo"
+    },
+    {
+     "city": "Victoria"
+    }
+   ],
+   "phone": "800-661-2208",
+   "website": "https://www.new-line.com/",
+   "notes": "Wholesale hose/fittings distributor founded 1972, HQ 9415 189 St Surrey (604-455-5400); candidate domain newlinehose.com is not the live site - actual site is new-line.com; Nanaimo/Victoria BC stores per Thomasnet/store listings.",
+   "source": "https://www.new-line.com/"
+  },
+  {
+   "id": "green-line-hose-fittings-ltd",
+   "name": "Green Line Hose & Fittings Ltd.",
+   "trades": [
+    "mechanical"
+   ],
+   "categories": [
+    "industrial hose",
+    "hydraulic hose and fittings",
+    "couplings and clamps",
+    "valves",
+    "pipe fittings"
+   ],
+   "divisions": [
+    "22"
+   ],
+   "hq": "Surrey, BC",
+   "locations": [
+    {
+     "city": "Vancouver"
+    },
+    {
+     "city": "Surrey"
+    },
+    {
+     "city": "Richmond"
+    },
+    {
+     "city": "Langley"
+    },
+    {
+     "city": "Victoria"
+    }
+   ],
+   "phone": "1-800-665-5444",
+   "website": "https://www.greenlinehose.com/",
+   "notes": "Canadian-owned hose/fittings distributor founded 1967 in Vancouver (first branch 1521 Venables St, 604-253-7561); HQ Surrey (#104-2945 190th St, 604-525-6700) with Pulsar Hydraulics/Green Line Manufacturing divisions; own locations page lists BC: Langley, Richmond, Surrey, Victoria plus Vancouver.",
+   "source": "https://www.greenlinehose.com/locations-vancouver-bc"
+  },
+  {
+   "id": "surrey-hvac-supply",
+   "name": "Surrey HVAC Supply",
+   "trades": [
+    "mechanical"
+   ],
+   "categories": [
+    "HVAC equipment",
+    "sheet metal",
+    "air conditioners",
+    "heat pumps",
+    "furnaces",
+    "gas hose pipe and valves",
+    "PVC pipe"
+   ],
+   "divisions": [
+    "23",
+    "22"
+   ],
+   "hq": "Surrey, BC",
+   "locations": [
+    {
+     "city": "Surrey"
+    }
+   ],
+   "phone": "604-574-1100",
+   "website": "http://www.surreyhvac.ca/",
+   "notes": "Authorized Maytag BC and Belvent distributor since 2020; single Newton-area Surrey location (101-104, 12885 85 Ave) with on-site delivery and CNC plasma custom sheet-metal work.",
+   "source": "http://www.surreyhvac.ca/"
+  },
+  {
+   "id": "leo-tools-ltd",
+   "name": "Leo Tools Ltd.",
+   "trades": [
+    "mechanical",
+    "electrical"
+   ],
+   "categories": [
+    "power tools",
+    "hand tools",
+    "contractor tools",
+    "safety equipment",
+    "ladders and scaffolding",
+    "welding equipment",
+    "tool storage"
+   ],
+   "divisions": [
+    "26",
+    "22",
+    "23"
+   ],
+   "hq": "Langley, BC",
+   "locations": [
+    {
+     "city": "Langley"
+    }
+   ],
+   "phone": "778-357-3396",
+   "website": "https://leotools.ca/",
+   "notes": "Online contractor tool supplier (Milwaukee, DeWalt, Makita, Bosch, Ridgid, Klein) for electricians, plumbers and HVAC trades, warehouse/pickup at 19585 56 Ave Unit 5, Langley; no Nelson location found on its website.",
+   "source": "https://leotools.ca/"
+  },
+  {
+   "id": "west-central-supply",
+   "name": "West Central Supply",
+   "trades": [
+    "mechanical"
+   ],
+   "categories": [
+    "plumbing",
+    "heating",
+    "hydronic heating",
+    "boilers",
+    "fireplaces",
+    "pumps",
+    "water filtration",
+    "pipe, valves and fittings",
+    "waterworks"
+   ],
+   "divisions": [
+    "22",
+    "23"
+   ],
+   "hq": "Quesnel, BC",
+   "locations": [
+    {
+     "city": "Quesnel"
+    }
+   ],
+   "phone": "250-992-9205",
+   "website": "https://www.westcentralsupply.ca/",
+   "notes": "Wholesale and retail distributor (also listed as West Central Pipe, 135 Keis Ave) serving Quesnel, Williams Lake and 100 Mile House from its Quesnel location for 25+ years; phone from association/listing, not shown on homepage.",
+   "source": "https://www.westcentralsupply.ca/"
+  },
+  {
+   "id": "crossroads-c-i-distributors-inc",
+   "name": "Crossroads C&I Distributors, Inc.",
+   "trades": [
+    "mechanical"
+   ],
+   "categories": [
+    "industrial insulation",
+    "commercial insulation",
+    "marine insulation",
+    "HVAC insulation",
+    "fire protection/firestopping",
+    "insulation fabrication",
+    "accessories"
+   ],
+   "divisions": [
+    "23",
+    "22"
+   ],
+   "hq": "Edmonton, AB",
+   "locations": [
+    {
+     "city": "Coquitlam"
+    }
+   ],
+   "phone": "604-421-1221",
+   "website": "https://www.crossroadsci.com/",
+   "notes": "Canada-wide distributor/fabricator of commercial, industrial and marine mechanical insulation; sole BC branch at #105-12 King Edward St, Coquitlam, head office Edmonton.",
+   "source": "https://crossroadsci.com/branches/bc/coquitlam/h90/"
   }
  ]
 }
