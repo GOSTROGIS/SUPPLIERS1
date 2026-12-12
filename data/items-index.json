@@ -191,6 +191,11 @@
    "count": 161,
    "file": "data/items/flashdash-electrical-supplies-ltd.json",
    "updated": "2026-12-12T17:28:25.555Z"
+  },
+  "national-fire-equipment-ltd": {
+   "count": 819,
+   "file": "data/items/national-fire-equipment-ltd.json",
+   "updated": "2026-12-12T17:40:23.409Z"
   }
  }
 }
