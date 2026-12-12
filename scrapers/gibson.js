@@ -15,7 +15,7 @@ async function main() {
   const seenCat = new Set([seed]), queue = [seed], products = new Map();
   while (queue.length) {
     const batch = queue.splice(0, 8);
-    const pages = await Promise.allSettled(batch.map((u) => fetchText(BASE + u)));
+    const pages = await Promise.allSettled(batch.map((u) => fetchText(BASE + u, { signal: AbortSignal.timeout(30000) })));
     pages.forEach((r, i) => {
       if (r.status !== "fulfilled") { console.log("cat fail", batch[i]); return; }
       for (const u of links(r.value, "/store/category/")) if (!seenCat.has(u)) { seenCat.add(u); queue.push(u); }
@@ -28,13 +28,14 @@ async function main() {
   let ok = 0, fail = 0;
   for (let i = 0; i < urls.length; i += 8) {
     const res = await Promise.allSettled(urls.slice(i, i + 8).map(async (u) => {
-      const html = await fetchText(BASE + u);
+      const html = await fetchText(BASE + u, { signal: AbortSignal.timeout(30000) });
       const title = (html.match(/<title>([^<]+)<\/title>/) || [])[1];
       const model = (html.match(/Model:\s*([^<]+)</) || [])[1];
       const slug = u.replace(/\/$/, "").split("/").pop();
       const img = (html.match(/<img[^>]+src="([^"]+)"/) || [])[1];
       return { sku: model ? model.trim() : slug, name: title ? unescapeHtml(title).trim() : slug, brand: null, unit: "ea", price: null, currency: "CAD", stock: "", image: img ? (img.startsWith("http") ? img : BASE + img) : null, url: BASE + u, category: products.get(u) || null };
     }));
+    console.log("batch", i, "ok", ok, "fail", fail);
     for (const r of res) { if (r.status === "fulfilled" && r.value) { items.push(r.value); ok++; } else fail++; }
   }
   console.log("ok", ok, "fail", fail);
