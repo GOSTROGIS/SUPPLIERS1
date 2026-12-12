@@ -206,6 +206,15 @@
    "count": 738,
    "file": "data/items/brite-lite.json",
    "updated": "2026-12-12T20:41:48.282Z"
+  },
+  "viking-supplynet": {
+   "count": 15361,
+   "file": "data/items/viking-supplynet.json",
+   "updated": "2026-12-12T20:49:47.288Z",
+   "files": [
+    "data/items/viking-supplynet.json",
+    "data/items/viking-supplynet-2.json"
+   ]
   }
  }
 }
