@@ -201,6 +201,11 @@
    "count": 24,
    "file": "data/items/gibson-electrical-supply.json",
    "updated": "2026-12-12T19:58:18.276Z"
+  },
+  "brite-lite": {
+   "count": 738,
+   "file": "data/items/brite-lite.json",
+   "updated": "2026-12-12T20:41:48.282Z"
   }
  }
 }
