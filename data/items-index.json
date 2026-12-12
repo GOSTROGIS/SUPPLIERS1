@@ -147,6 +147,11 @@
    "count": 1317,
    "file": "data/items/sakura-distributors-inc.json",
    "updated": "2026-12-12T16:24:47.940Z"
+  },
+  "commercial-lighting-products-ltd": {
+   "count": 479,
+   "file": "data/items/commercial-lighting-products-ltd.json",
+   "updated": "2026-12-12T16:34:28.216Z"
   }
  }
 }
