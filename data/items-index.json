@@ -198,9 +198,9 @@
    "updated": "2026-12-12T17:40:23.409Z"
   },
   "gibson-electrical-supply": {
-   "count": 24,
+   "count": 456,
    "file": "data/items/gibson-electrical-supply.json",
-   "updated": "2026-12-12T19:58:18.276Z"
+   "updated": "2026-12-12T22:34:44.501Z"
   },
   "brite-lite": {
    "count": 738,
@@ -217,9 +217,9 @@
    ]
   },
   "sinclair-supply-ltd": {
-   "count": 4908,
+   "count": 12542,
    "file": "data/items/sinclair-supply-ltd.json",
-   "updated": "2026-12-12T21:14:26.385Z"
+   "updated": "2026-12-12T22:30:39.392Z"
   }
  }
 }
