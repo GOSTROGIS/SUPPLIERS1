@@ -267,7 +267,7 @@
    ]
   },
   "wesco-distribution-canada": {
-   "count": 28448,
+   "count": 28723,
    "files": [
     "data/items/wesco-distribution-canada.json",
     "data/items/wesco-distribution-canada-2.json",
@@ -417,10 +417,11 @@
    ]
   },
   "wolseley-canada-inc": {
-   "count": 28885,
+   "count": 31746,
    "files": [
     "data/items/wolseley-canada-inc.json",
-    "data/items/wolseley-canada-inc-2.json"
+    "data/items/wolseley-canada-inc-2.json",
+    "data/items/wolseley-canada-inc-3.json"
    ]
   }
  }
