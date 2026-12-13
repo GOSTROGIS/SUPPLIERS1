@@ -267,10 +267,14 @@
    ]
   },
   "wesco-distribution-canada": {
-   "count": 13282
+   "count": 14626,
+   "files": [
+    "data/items/wesco-distribution-canada.json",
+    "data/items/wesco-distribution-canada-2.json"
+   ]
   },
   "proax-technologies-ltd": {
-   "count": 896723,
+   "count": 896934,
    "files": [
     "data/items/proax-technologies-ltd.json",
     "data/items/proax-technologies-ltd-2.json",
