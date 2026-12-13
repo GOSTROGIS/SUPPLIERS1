@@ -7,7 +7,7 @@ let items=[];try{items=lib.loadAllItems(ID)}catch(e){}
 const seen=new Set(items.map(i=>i.sku));
 async function batch(a){
  const ids=Array.from({length:1000},(_,i)=>a+i).join(',');
- for(let t=0;t<4;t++){try{
+ for(let t=0;t<12;t++){try{
   const r=await fetch('https://proax.ca/api-v2/web/products/list?ids='+ids,{headers:{'User-Agent':'Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131'},signal:AbortSignal.timeout(60000)});
   if(!r.ok)throw new Error(r.status);
   return (await r.json()).data||{};
