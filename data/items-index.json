@@ -408,7 +408,11 @@
    ]
   },
   "flocor": {
-   "count": 11243
+   "count": 12599,
+   "files": [
+    "data/items/flocor.json",
+    "data/items/flocor-2.json"
+   ]
   }
  }
 }
