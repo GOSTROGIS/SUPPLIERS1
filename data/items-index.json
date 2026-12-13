@@ -417,7 +417,7 @@
    ]
   },
   "wolseley-canada-inc": {
-   "count": 102025,
+   "count": 103270,
    "files": [
     "data/items/wolseley-canada-inc.json",
     "data/items/wolseley-canada-inc-2.json",
@@ -425,7 +425,8 @@
     "data/items/wolseley-canada-inc-4.json",
     "data/items/wolseley-canada-inc-5.json",
     "data/items/wolseley-canada-inc-6.json",
-    "data/items/wolseley-canada-inc-7.json"
+    "data/items/wolseley-canada-inc-7.json",
+    "data/items/wolseley-canada-inc-8.json"
    ]
   }
  }
