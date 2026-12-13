@@ -265,6 +265,11 @@
     "data/items/bartle-gibson-co-ltd-19.json",
     "data/items/bartle-gibson-co-ltd-20.json"
    ]
+  },
+  "wesco-distribution-canada": {
+   "count": 1063,
+   "file": "data/items/wesco-distribution-canada.json",
+   "updated": "2026-12-13T07:23:04.642Z"
   }
  }
 }
