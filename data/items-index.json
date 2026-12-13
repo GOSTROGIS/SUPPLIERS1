@@ -267,7 +267,7 @@
    ]
   },
   "wesco-distribution-canada": {
-   "count": 24290,
+   "count": 24353,
    "files": [
     "data/items/wesco-distribution-canada.json",
     "data/items/wesco-distribution-canada-2.json"
@@ -408,7 +408,7 @@
    ]
   },
   "flocor": {
-   "count": 17537,
+   "count": 19425,
    "files": [
     "data/items/flocor.json",
     "data/items/flocor-2.json"
