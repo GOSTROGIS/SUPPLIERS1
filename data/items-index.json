@@ -220,6 +220,18 @@
    "count": 12542,
    "file": "data/items/sinclair-supply-ltd.json",
    "updated": "2026-12-12T22:30:39.392Z"
+  },
+  "adi-global-distribution-inc": {
+   "count": 37217,
+   "file": "data/items/adi-global-distribution-inc.json",
+   "updated": "2026-12-13T02:27:50.009Z",
+   "files": [
+    "data/items/adi-global-distribution-inc.json",
+    "data/items/adi-global-distribution-inc-2.json",
+    "data/items/adi-global-distribution-inc-3.json",
+    "data/items/adi-global-distribution-inc-4.json",
+    "data/items/adi-global-distribution-inc-5.json"
+   ]
   }
  }
 }
