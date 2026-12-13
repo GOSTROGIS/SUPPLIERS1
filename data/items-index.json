@@ -238,6 +238,33 @@
     "data/items/adi-global-distribution-inc-10.json",
     "data/items/adi-global-distribution-inc-11.json"
    ]
+  },
+  "bartle-gibson-co-ltd": {
+   "count": 173314,
+   "file": "data/items/bartle-gibson-co-ltd.json",
+   "updated": "2026-12-13T04:10:51.815Z",
+   "files": [
+    "data/items/bartle-gibson-co-ltd.json",
+    "data/items/bartle-gibson-co-ltd-2.json",
+    "data/items/bartle-gibson-co-ltd-3.json",
+    "data/items/bartle-gibson-co-ltd-4.json",
+    "data/items/bartle-gibson-co-ltd-5.json",
+    "data/items/bartle-gibson-co-ltd-6.json",
+    "data/items/bartle-gibson-co-ltd-7.json",
+    "data/items/bartle-gibson-co-ltd-8.json",
+    "data/items/bartle-gibson-co-ltd-9.json",
+    "data/items/bartle-gibson-co-ltd-10.json",
+    "data/items/bartle-gibson-co-ltd-11.json",
+    "data/items/bartle-gibson-co-ltd-12.json",
+    "data/items/bartle-gibson-co-ltd-13.json",
+    "data/items/bartle-gibson-co-ltd-14.json",
+    "data/items/bartle-gibson-co-ltd-15.json",
+    "data/items/bartle-gibson-co-ltd-16.json",
+    "data/items/bartle-gibson-co-ltd-17.json",
+    "data/items/bartle-gibson-co-ltd-18.json",
+    "data/items/bartle-gibson-co-ltd-19.json",
+    "data/items/bartle-gibson-co-ltd-20.json"
+   ]
   }
  }
 }
