@@ -267,10 +267,10 @@
    ]
   },
   "wesco-distribution-canada": {
-   "count": 6420
+   "count": 6930
   },
   "proax-technologies-ltd": {
-   "count": 524210,
+   "count": 615787,
    "files": [
     "data/items/proax-technologies-ltd.json",
     "data/items/proax-technologies-ltd-2.json",
@@ -320,7 +320,16 @@
     "data/items/proax-technologies-ltd-46.json",
     "data/items/proax-technologies-ltd-47.json",
     "data/items/proax-technologies-ltd-48.json",
-    "data/items/proax-technologies-ltd-49.json"
+    "data/items/proax-technologies-ltd-49.json",
+    "data/items/proax-technologies-ltd-50.json",
+    "data/items/proax-technologies-ltd-51.json",
+    "data/items/proax-technologies-ltd-52.json",
+    "data/items/proax-technologies-ltd-53.json",
+    "data/items/proax-technologies-ltd-54.json",
+    "data/items/proax-technologies-ltd-55.json",
+    "data/items/proax-technologies-ltd-56.json",
+    "data/items/proax-technologies-ltd-57.json",
+    "data/items/proax-technologies-ltd-58.json"
    ]
   }
  }
