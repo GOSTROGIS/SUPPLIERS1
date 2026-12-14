@@ -430,6 +430,14 @@
     "data/items/wolseley-canada-inc-8.json",
     "data/items/wolseley-canada-inc-9.json"
    ]
+  },
+  "trane-supply": {
+   "count": 39996,
+   "files": [
+    "data/items/trane-supply.json",
+    "data/items/trane-supply-2.json",
+    "data/items/trane-supply-3.json"
+   ]
   }
  }
 }
