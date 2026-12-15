@@ -112,7 +112,7 @@
    ]
   },
   "westburne-division-of-rexel-canada": {
-   "count": 109222,
+   "count": 109812,
    "file": "data/items/westburne-division-of-rexel-canada.json",
    "updated": "2026-12-12T16:06:36.178Z",
    "files": [
@@ -131,7 +131,8 @@
     "data/items/westburne-division-of-rexel-canada-13.json",
     "data/items/westburne-division-of-rexel-canada-14.json",
     "data/items/westburne-division-of-rexel-canada-15.json",
-    "data/items/westburne-division-of-rexel-canada-16.json"
+    "data/items/westburne-division-of-rexel-canada-16.json",
+    "data/items/westburne-division-of-rexel-canada-17.json"
    ]
   },
   "nedco-division-of-rexel-canada": {
@@ -476,7 +477,7 @@
    ]
   },
   "motion-canada": {
-   "count": 30105,
+   "count": 30231,
    "files": [
     "data/items/motion-canada.json",
     "data/items/motion-canada-2.json",
