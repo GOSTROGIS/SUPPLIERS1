@@ -473,10 +473,11 @@
    ]
   },
   "motion-canada": {
-   "count": 21925,
+   "count": 22330,
    "files": [
     "data/items/motion-canada.json",
-    "data/items/motion-canada-2.json"
+    "data/items/motion-canada-2.json",
+    "data/items/motion-canada-3.json"
    ]
   }
  }
