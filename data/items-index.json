@@ -112,7 +112,7 @@
    ]
   },
   "westburne-division-of-rexel-canada": {
-   "count": 150953,
+   "count": 153345,
    "file": "data/items/westburne-division-of-rexel-canada.json",
    "updated": "2026-12-12T16:06:36.178Z",
    "files": [
@@ -483,7 +483,7 @@
    ]
   },
   "motion-canada": {
-   "count": 36039,
+   "count": 36255,
    "files": [
     "data/items/motion-canada.json",
     "data/items/motion-canada-2.json",
