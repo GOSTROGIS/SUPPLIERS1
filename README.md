@@ -1,6 +1,6 @@
 # SUPPLIERS1 — BC mechanical & electrical supplier directory and catalogue feed
 
-The supplier directory and item catalogue for **Landbraid Consulting**, feeding
+The supplier directory and item catalogue for **Ferralith Consulting**, feeding
 **SlipCurve Estimating** directly: the Estimating module's Pricing Library has a
 **Suppliers** tab that reads this repo on every open (via SlipCurve's
 `engine/mc-suppliers.js`). Nothing is copied into SlipCurve — correct or extend
